@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+pycaw
+pymongo
+python-dotenv
+comtypes
+
+pip install opencv-python mediapipe pycaw pymongo python-dotenv comtypes
